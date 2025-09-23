@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 94301
-- Total unsafe functions: 93.75% (2281 / 2433)
-- Total statements in unsafe blocks: 14098
+- Total lines: 94311
+- Total unsafe functions: 93.55% (2277 / 2434)
+- Total statements in unsafe blocks: 14091
 - Total static mut items: 202
-- Total unwrap calls: 228
+- Total unwrap calls: 229
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
 | :---------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -12,7 +12,7 @@ Code Report
 | src/alerts.rs                       |                13/13 |     39/133 |          1 |      1 |
 | src/arguments.rs                    |                40/43 |    180/519 |          0 |      1 |
 | src/attributes.rs                   |                  0/2 |       0/18 |          0 |      0 |
-| src/cfg_.rs                         |                  6/8 |     61/116 |          2 |      8 |
+| src/cfg_.rs                         |                  5/8 |     61/116 |          2 |      8 |
 | src/client_.rs                      |                13/13 |    119/393 |         15 |      3 |
 | src/cmd_/cmd_attach_session.rs      |                  2/2 |      23/80 |          0 |      0 |
 | src/cmd_/cmd_bind_key.rs            |                  1/2 |      12/31 |          0 |      0 |
@@ -47,7 +47,7 @@ Code Report
 | src/cmd_/cmd_new_window.rs          |                  1/1 |      38/82 |          0 |      0 |
 | src/cmd_/cmd_paste_buffer.rs        |                  1/1 |      12/44 |          0 |      0 |
 | src/cmd_/cmd_pipe_pane.rs           |                  4/4 |     42/104 |          0 |      0 |
-| src/cmd_/cmd_queue.rs               |                41/41 |    155/419 |          3 |      1 |
+| src/cmd_/cmd_queue.rs               |                40/41 |    152/418 |          3 |      2 |
 | src/cmd_/cmd_refresh_client.rs      |                  6/6 |     40/197 |          0 |      0 |
 | src/cmd_/cmd_rename_session.rs      |                  1/1 |      15/25 |          0 |      0 |
 | src/cmd_/cmd_rename_window.rs       |                  1/1 |       9/11 |          0 |      0 |
@@ -77,7 +77,7 @@ Code Report
 | src/cmd_/cmd_switch_client.rs       |                  1/1 |      20/66 |          0 |      0 |
 | src/cmd_/cmd_unbind_key.rs          |                  1/1 |      11/40 |          0 |      0 |
 | src/cmd_/cmd_wait_for.rs            |                  8/9 |     45/102 |          1 |      0 |
-| src/cmd_/mod.rs                     |                31/33 |    133/318 |          0 |      1 |
+| src/cmd_/mod.rs                     |                30/33 |    129/317 |          0 |      1 |
 | src/cmd_parse.rs                    |                27/34 |    173/610 |          0 |     10 |
 | src/colour.rs                       |                 3/19 |     20/158 |          0 |      6 |
 | src/compat/b64.rs                   |                  2/7 |      14/81 |          0 |      0 |
@@ -92,7 +92,7 @@ Code Report
 | src/compat/imsg_buffer.rs           |                54/54 |    171/340 |          0 |      1 |
 | src/compat/mod.rs                   |                  0/1 |        0/1 |          0 |      0 |
 | src/compat/ntohll.rs                |                  2/2 |        0/6 |          0 |      0 |
-| src/compat/queue.rs                 |                27/29 |     63/117 |          0 |      0 |
+| src/compat/queue.rs                 |                27/30 |     63/119 |          0 |      0 |
 | src/compat/reallocarray.rs          |                  1/1 |        2/6 |          0 |      0 |
 | src/compat/recallocarray.rs         |                  1/1 |      12/28 |          0 |      0 |
 | src/compat/setproctitle.rs          |                  2/2 |        4/9 |          0 |      0 |
@@ -139,7 +139,7 @@ Code Report
 | src/osdep.rs                        |                  6/6 |      47/79 |          2 |      0 |
 | src/paste.rs                        |                15/17 |     89/151 |          5 |      0 |
 | src/popup.rs                        |                14/18 |    199/437 |          0 |      2 |
-| src/proc.rs                         |                17/17 |    110/190 |          0 |      6 |
+| src/proc.rs                         |                16/17 |    110/190 |          0 |      6 |
 | src/regsub.rs                       |                  3/3 |      19/51 |          0 |      0 |
 | src/resize.rs                       |                10/10 |     55/212 |          0 |      4 |
 | src/screen_.rs                      |                24/24 |    163/367 |          1 |      0 |
