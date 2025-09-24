@@ -1,8 +1,8 @@
 Code Report
 ===========
-- Total lines: 94311
+- Total lines: 94306
 - Total unsafe functions: 93.55% (2277 / 2434)
-- Total statements in unsafe blocks: 14091
+- Total statements in unsafe blocks: 14090
 - Total static mut items: 202
 - Total unwrap calls: 229
 
@@ -162,7 +162,7 @@ Code Report
 | src/tty_term_.rs                    |                19/19 |     97/543 |          4 |      0 |
 | src/utempter.rs                     |                  0/0 |        0/0 |          0 |      0 |
 | src/utf8.rs                         |                25/34 |    126/337 |          1 |      0 |
-| src/utf8_combined.rs                |                  4/4 |       9/19 |          0 |      0 |
+| src/utf8_combined.rs                |                  4/4 |       8/17 |          0 |      0 |
 | src/window_.rs                      |                78/82 |    396/891 |          3 |      3 |
 | src/window_buffer.rs                |                17/17 |    123/239 |          0 |      3 |
 | src/window_client.rs                |                12/12 |     76/150 |          0 |      3 |
