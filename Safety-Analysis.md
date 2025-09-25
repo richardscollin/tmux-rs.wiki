@@ -1,8 +1,8 @@
 Code Report
 ===========
-- Total lines: 94306
+- Total lines: 94296
 - Total unsafe functions: 93.55% (2277 / 2434)
-- Total statements in unsafe blocks: 14090
+- Total statements in unsafe blocks: 14089
 - Total static mut items: 202
 - Total unwrap calls: 229
 
@@ -143,7 +143,7 @@ Code Report
 | src/regsub.rs                       |                  3/3 |      19/51 |          0 |      0 |
 | src/resize.rs                       |                10/10 |     55/212 |          0 |      4 |
 | src/screen_.rs                      |                24/24 |    163/367 |          1 |      0 |
-| src/screen_redraw.rs                |                19/19 |    195/441 |          0 |      2 |
+| src/screen_redraw.rs                |                19/19 |    194/439 |          0 |      2 |
 | src/screen_write.rs                 |                68/68 |   600/1240 |          1 |      1 |
 | src/server.rs                       |                17/17 |    112/277 |         12 |      0 |
 | src/server_acl.rs                   |                 9/10 |      26/62 |          1 |      0 |
