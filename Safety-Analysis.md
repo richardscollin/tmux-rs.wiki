@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 94296
+- Total lines: 94299
 - Total unsafe functions: 93.55% (2277 / 2434)
 - Total statements in unsafe blocks: 14089
 - Total static mut items: 202
-- Total unwrap calls: 229
+- Total unwrap calls: 227
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
 | :---------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -141,7 +141,7 @@ Code Report
 | src/popup.rs                        |                14/18 |    199/437 |          0 |      2 |
 | src/proc.rs                         |                16/17 |    110/190 |          0 |      6 |
 | src/regsub.rs                       |                  3/3 |      19/51 |          0 |      0 |
-| src/resize.rs                       |                10/10 |     55/212 |          0 |      4 |
+| src/resize.rs                       |                10/10 |     55/212 |          0 |      2 |
 | src/screen_.rs                      |                24/24 |    163/367 |          1 |      0 |
 | src/screen_redraw.rs                |                19/19 |    194/439 |          0 |      2 |
 | src/screen_write.rs                 |                68/68 |   600/1240 |          1 |      1 |
