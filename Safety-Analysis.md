@@ -1,9 +1,9 @@
 Code Report
 ===========
-- Total lines: 94299
-- Total unsafe functions: 93.55% (2277 / 2434)
+- Total lines: 94291
+- Total unsafe functions: 93.56% (2282 / 2439)
 - Total statements in unsafe blocks: 14089
-- Total static mut items: 202
+- Total static mut items: 198
 - Total unwrap calls: 227
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
@@ -100,7 +100,7 @@ Code Report
 | src/compat/strlcpy.rs               |                  1/1 |        4/5 |          0 |      0 |
 | src/compat/strtonum.rs              |                  1/2 |       1/23 |          0 |      0 |
 | src/compat/systemd.rs               |                  0/1 |        1/3 |          0 |      0 |
-| src/compat/tree.rs                  |                32/33 |     81/299 |          0 |      0 |
+| src/compat/tree.rs                  |                37/38 |     83/301 |          0 |      0 |
 | src/compat/unvis.rs                 |                  3/3 |     19/143 |          0 |      0 |
 | src/compat/vis.rs                   |                  8/9 |      35/69 |          0 |      0 |
 | src/control.rs                      |                37/41 |    208/507 |          0 |      2 |
@@ -113,7 +113,7 @@ Code Report
 | src/grid_.rs                        |                51/51 |    322/797 |          1 |      2 |
 | src/grid_reader_.rs                 |                17/17 |     67/219 |          0 |      0 |
 | src/grid_view.rs                    |                16/17 |      47/83 |          0 |      0 |
-| src/hyperlinks_.rs                  |                  7/9 |      52/84 |          3 |      0 |
+| src/hyperlinks_.rs                  |                  7/9 |      50/82 |          1 |      0 |
 | src/image_.rs                       |                  6/7 |      28/81 |          2 |      3 |
 | src/image_sixel.rs                  |                16/17 |    146/338 |          0 |      4 |
 | src/input.rs                        |                65/66 |   384/1013 |          0 |     10 |
