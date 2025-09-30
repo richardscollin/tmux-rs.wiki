@@ -1,15 +1,15 @@
 Code Report
 ===========
-- Total lines: 94291
-- Total unsafe functions: 93.56% (2282 / 2439)
-- Total statements in unsafe blocks: 14089
-- Total static mut items: 198
-- Total unwrap calls: 227
+- Total lines: 93948
+- Total unsafe functions: 93.20% (2274 / 2440)
+- Total statements in unsafe blocks: 14088
+- Total static mut items: 196
+- Total unwrap calls: 226
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
 | :---------------------------------- |  ------------------: | ---------: | ---------: | -----: |
 | build.rs                            |                  0/3 |       0/32 |          0 |      2 |
-| src/alerts.rs                       |                13/13 |     39/133 |          1 |      1 |
+| src/alerts.rs                       |                 5/13 |     35/130 |          0 |      0 |
 | src/arguments.rs                    |                40/43 |    180/519 |          0 |      1 |
 | src/attributes.rs                   |                  0/2 |       0/18 |          0 |      0 |
 | src/cfg_.rs                         |                  5/8 |     61/116 |          2 |      8 |
@@ -125,7 +125,7 @@ Code Report
 | src/layout.rs                       |                33/33 |    194/534 |          0 |      4 |
 | src/layout_custom.rs                |                  8/8 |     37/190 |          0 |      2 |
 | src/layout_set.rs                   |                12/12 |    191/394 |          0 |      0 |
-| src/lib.rs                          |                14/24 |     34/129 |          0 |      1 |
+| src/lib.rs                          |                14/24 |     33/127 |          0 |      1 |
 | src/libc.rs                         |                44/48 |     53/125 |          0 |      1 |
 | src/log.rs                          |                 1/11 |      18/63 |          0 |      6 |
 | src/main.rs                         |                  0/1 |       6/17 |          0 |      1 |
@@ -134,7 +134,7 @@ Code Report
 | src/names.rs                        |                  6/6 |      45/84 |          0 |      0 |
 | src/ncurses_.rs                     |                  0/0 |        0/0 |          0 |      0 |
 | src/notify.rs                       |                12/12 |     98/178 |          0 |      0 |
-| src/options_.rs                     |                61/65 |    242/665 |          0 |     18 |
+| src/options_.rs                     |                61/66 |    246/672 |          0 |     18 |
 | src/options_table.rs                |                  0/0 |        0/0 |          3 |      0 |
 | src/osdep.rs                        |                  6/6 |      47/79 |          2 |      0 |
 | src/paste.rs                        |                15/17 |     89/151 |          5 |      0 |
