@@ -1,8 +1,8 @@
 Code Report
 ===========
-- Total lines: 93948
-- Total unsafe functions: 93.20% (2274 / 2440)
-- Total statements in unsafe blocks: 14088
+- Total lines: 93913
+- Total unsafe functions: 93.11% (2270 / 2438)
+- Total statements in unsafe blocks: 14083
 - Total static mut items: 196
 - Total unwrap calls: 226
 
@@ -70,7 +70,7 @@ Code Report
 | src/cmd_/cmd_show_messages.rs       |                  2/2 |      15/37 |          0 |      0 |
 | src/cmd_/cmd_show_options.rs        |                  3/3 |     31/129 |          0 |      0 |
 | src/cmd_/cmd_show_prompt_history.rs |                  1/1 |       6/33 |          0 |      0 |
-| src/cmd_/cmd_source_file.rs         |                  6/6 |     49/111 |          0 |      0 |
+| src/cmd_/cmd_source_file.rs         |                  6/6 |     48/110 |          0 |      0 |
 | src/cmd_/cmd_split_window.rs        |                  1/1 |     55/106 |          0 |      0 |
 | src/cmd_/cmd_swap_pane.rs           |                  1/1 |      12/81 |          0 |      0 |
 | src/cmd_/cmd_swap_window.rs         |                  1/1 |      25/34 |          0 |      0 |
@@ -96,7 +96,7 @@ Code Report
 | src/compat/reallocarray.rs          |                  1/1 |        2/6 |          0 |      0 |
 | src/compat/recallocarray.rs         |                  1/1 |      12/28 |          0 |      0 |
 | src/compat/setproctitle.rs          |                  2/2 |        4/9 |          0 |      0 |
-| src/compat/strlcat.rs               |                  1/1 |        5/6 |          0 |      0 |
+| src/compat/strlcat.rs               |                  2/2 |      10/12 |          0 |      0 |
 | src/compat/strlcpy.rs               |                  1/1 |        4/5 |          0 |      0 |
 | src/compat/strtonum.rs              |                  1/2 |       1/23 |          0 |      0 |
 | src/compat/systemd.rs               |                  0/1 |        1/3 |          0 |      0 |
@@ -120,13 +120,13 @@ Code Report
 | src/input_keys.rs                   |                11/12 |     76/209 |          3 |      3 |
 | src/job_.rs                         |                14/14 |     63/205 |          1 |      0 |
 | src/key_bindings_.rs                |                18/20 |     82/163 |          1 |      1 |
-| src/key_string.rs                   |                  4/4 |     29/192 |          1 |      0 |
+| src/key_string.rs                   |                  4/4 |     28/191 |          1 |      0 |
 | src/keyc_mouse_key.rs               |                  0/0 |        0/0 |          0 |      0 |
 | src/layout.rs                       |                33/33 |    194/534 |          0 |      4 |
 | src/layout_custom.rs                |                  8/8 |     37/190 |          0 |      2 |
 | src/layout_set.rs                   |                12/12 |    191/394 |          0 |      0 |
 | src/lib.rs                          |                14/24 |     33/127 |          0 |      1 |
-| src/libc.rs                         |                44/48 |     53/125 |          0 |      1 |
+| src/libc.rs                         |                41/45 |     54/124 |          0 |      1 |
 | src/log.rs                          |                 1/11 |      18/63 |          0 |      6 |
 | src/main.rs                         |                  0/1 |       6/17 |          0 |      1 |
 | src/menu_.rs                        |                12/12 |    113/328 |          0 |      4 |
@@ -138,7 +138,7 @@ Code Report
 | src/options_table.rs                |                  0/0 |        0/0 |          3 |      0 |
 | src/osdep.rs                        |                  6/6 |      47/79 |          2 |      0 |
 | src/paste.rs                        |                15/17 |     89/151 |          5 |      0 |
-| src/popup.rs                        |                14/18 |    199/437 |          0 |      2 |
+| src/popup.rs                        |                14/19 |    193/434 |          0 |      2 |
 | src/proc.rs                         |                16/17 |    110/190 |          0 |      6 |
 | src/regsub.rs                       |                  3/3 |      19/51 |          0 |      0 |
 | src/resize.rs                       |                10/10 |     55/212 |          0 |      2 |
@@ -161,10 +161,10 @@ Code Report
 | src/tty_keys.rs                     |                17/17 |    249/665 |          0 |      1 |
 | src/tty_term_.rs                    |                19/19 |     97/543 |          4 |      0 |
 | src/utempter.rs                     |                  0/0 |        0/0 |          0 |      0 |
-| src/utf8.rs                         |                25/34 |    126/337 |          1 |      0 |
-| src/utf8_combined.rs                |                  4/4 |       8/17 |          0 |      0 |
+| src/utf8.rs                         |                23/33 |    123/331 |          1 |      0 |
+| src/utf8_combined.rs                |                  4/4 |       7/17 |          0 |      0 |
 | src/window_.rs                      |                78/82 |    396/891 |          3 |      3 |
-| src/window_buffer.rs                |                17/17 |    123/239 |          0 |      3 |
+| src/window_buffer.rs                |                17/17 |    124/240 |          0 |      3 |
 | src/window_client.rs                |                12/12 |     76/150 |          0 |      3 |
 | src/window_clock.rs                 |                  6/6 |     64/103 |          0 |      0 |
 | src/window_copy.rs                  |              193/193 |  1527/2983 |          0 |      5 |
