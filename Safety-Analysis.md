@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 93913
-- Total unsafe functions: 93.11% (2270 / 2438)
-- Total statements in unsafe blocks: 14083
+- Total lines: 93783
+- Total unsafe functions: 92.98% (2266 / 2437)
+- Total statements in unsafe blocks: 14079
 - Total static mut items: 196
-- Total unwrap calls: 226
+- Total unwrap calls: 229
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
 | :---------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -36,7 +36,7 @@ Code Report
 | src/cmd_/cmd_kill_window.rs         |                  1/1 |      10/37 |          0 |      0 |
 | src/cmd_/cmd_list_buffers.rs        |                  1/1 |       7/24 |          0 |      0 |
 | src/cmd_/cmd_list_clients.rs        |                  1/1 |       9/30 |          0 |      0 |
-| src/cmd_/cmd_list_keys.rs           |                  5/5 |     36/200 |          0 |      2 |
+| src/cmd_/cmd_list_keys.rs           |                  5/5 |     36/194 |          0 |      2 |
 | src/cmd_/cmd_list_panes.rs          |                  3/4 |      13/40 |          0 |      0 |
 | src/cmd_/cmd_list_sessions.rs       |                  1/1 |       6/22 |          0 |      0 |
 | src/cmd_/cmd_list_windows.rs        |                  3/3 |      10/33 |          0 |      0 |
@@ -108,7 +108,7 @@ Code Report
 | src/environ_.rs                     |                13/15 |     47/114 |          0 |      2 |
 | src/event_.rs                       |                12/12 |      14/34 |          0 |      0 |
 | src/file.rs                         |                29/30 |    189/485 |          0 |      1 |
-| src/format.rs                       |              234/241 |   915/2445 |          2 |     11 |
+| src/format.rs                       |              231/241 |   912/2442 |          2 |     14 |
 | src/format_draw_.rs                 |                15/16 |    168/543 |          0 |      0 |
 | src/grid_.rs                        |                51/51 |    322/797 |          1 |      2 |
 | src/grid_reader_.rs                 |                17/17 |     67/219 |          0 |      0 |
@@ -118,15 +118,15 @@ Code Report
 | src/image_sixel.rs                  |                16/17 |    146/338 |          0 |      4 |
 | src/input.rs                        |                65/66 |   384/1013 |          0 |     10 |
 | src/input_keys.rs                   |                11/12 |     76/209 |          3 |      3 |
-| src/job_.rs                         |                14/14 |     63/205 |          1 |      0 |
+| src/job_.rs                         |                14/14 |     63/206 |          1 |      0 |
 | src/key_bindings_.rs                |                18/20 |     82/163 |          1 |      1 |
 | src/key_string.rs                   |                  4/4 |     28/191 |          1 |      0 |
 | src/keyc_mouse_key.rs               |                  0/0 |        0/0 |          0 |      0 |
 | src/layout.rs                       |                33/33 |    194/534 |          0 |      4 |
 | src/layout_custom.rs                |                  8/8 |     37/190 |          0 |      2 |
 | src/layout_set.rs                   |                12/12 |    191/394 |          0 |      0 |
-| src/lib.rs                          |                14/24 |     33/127 |          0 |      1 |
-| src/libc.rs                         |                41/45 |     54/124 |          0 |      1 |
+| src/lib.rs                          |                14/24 |     33/126 |          0 |      1 |
+| src/libc.rs                         |                40/44 |     53/122 |          0 |      1 |
 | src/log.rs                          |                 1/11 |      18/63 |          0 |      6 |
 | src/main.rs                         |                  0/1 |       6/17 |          0 |      1 |
 | src/menu_.rs                        |                12/12 |    113/328 |          0 |      4 |
@@ -151,15 +151,15 @@ Code Report
 | src/server_fn.rs                    |                26/26 |     74/230 |          0 |      0 |
 | src/session_.rs                     |                36/38 |    179/354 |          2 |      1 |
 | src/spawn.rs                        |                  3/3 |     61/280 |          0 |      0 |
-| src/status.rs                       |                47/49 |   397/1112 |          2 |     15 |
+| src/status.rs                       |                47/49 |   395/1108 |          2 |     15 |
 | src/style_.rs                       |                  7/7 |     47/225 |          2 |      8 |
 | src/tmux.rs                         |                11/15 |     77/245 |          8 |     17 |
 | src/tmux_protocol.rs                |                  0/0 |        0/1 |          0 |      0 |
-| src/tty_.rs                         |              117/117 |   691/1568 |          3 |      3 |
+| src/tty_.rs                         |              117/117 |   691/1570 |          3 |      3 |
 | src/tty_acs.rs                      |                  4/8 |      11/32 |          0 |      0 |
-| src/tty_features.rs                 |                  4/4 |      16/58 |          1 |      0 |
+| src/tty_features.rs                 |                  4/4 |      16/55 |          1 |      0 |
 | src/tty_keys.rs                     |                17/17 |    249/665 |          0 |      1 |
-| src/tty_term_.rs                    |                19/19 |     97/543 |          4 |      0 |
+| src/tty_term_.rs                    |                19/19 |     99/543 |          4 |      0 |
 | src/utempter.rs                     |                  0/0 |        0/0 |          0 |      0 |
 | src/utf8.rs                         |                23/33 |    123/331 |          1 |      0 |
 | src/utf8_combined.rs                |                  4/4 |       7/17 |          0 |      0 |
