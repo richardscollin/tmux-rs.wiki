@@ -1,9 +1,9 @@
 Code Report
 ===========
-- Total lines: 93880
-- Total unsafe functions: 92.92% (2269 / 2442)
-- Total statements in unsafe blocks: 14059
-- Total static mut items: 194
+- Total lines: 93861
+- Total unsafe functions: 92.91% (2268 / 2441)
+- Total statements in unsafe blocks: 14058
+- Total static mut items: 192
 - Total unwrap calls: 232
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
@@ -12,8 +12,9 @@ Code Report
 | src/alerts.rs                       |                 5/13 |     35/130 |          0 |      0 |
 | src/arguments.rs                    |                40/43 |    180/519 |          0 |      1 |
 | src/attributes.rs                   |                  0/2 |       0/18 |          0 |      0 |
+| src/bitstr.rs                       |                  5/5 |      11/17 |          0 |      0 |
 | src/cfg_.rs                         |                  5/8 |     61/116 |          2 |      8 |
-| src/client_.rs                      |                13/13 |    119/393 |         15 |      3 |
+| src/client_.rs                      |                13/13 |    119/389 |         14 |      3 |
 | src/cmd_/cmd_attach_session.rs      |                  2/2 |      23/80 |          0 |      0 |
 | src/cmd_/cmd_bind_key.rs            |                  1/2 |      12/31 |          0 |      0 |
 | src/cmd_/cmd_break_pane.rs          |                  1/1 |      44/77 |          0 |      1 |
@@ -79,7 +80,7 @@ Code Report
 | src/cmd_/cmd_wait_for.rs            |                  8/9 |     45/102 |          1 |      0 |
 | src/cmd_/mod.rs                     |                30/33 |    128/313 |          0 |      1 |
 | src/cmd_parse.rs                    |                27/34 |    173/610 |          0 |     10 |
-| src/colour.rs                       |                 3/19 |     20/158 |          0 |      4 |
+| src/colour.rs                       |                 2/18 |     19/156 |          0 |      4 |
 | src/compat/b64.rs                   |                  2/7 |      14/81 |          0 |      0 |
 | src/compat/closefrom.rs             |                  0/1 |        2/4 |          0 |      0 |
 | src/compat/fdforkpty.rs             |                  1/2 |        1/3 |          0 |      0 |
@@ -125,7 +126,7 @@ Code Report
 | src/layout.rs                       |                33/33 |    194/534 |          0 |      4 |
 | src/layout_custom.rs                |                  8/8 |     37/190 |          0 |      2 |
 | src/layout_set.rs                   |                12/12 |    191/394 |          0 |      0 |
-| src/lib.rs                          |                14/24 |     33/126 |          0 |      1 |
+| src/lib.rs                          |                 9/19 |     22/100 |          0 |      1 |
 | src/libc.rs                         |                40/44 |     53/122 |          0 |      1 |
 | src/log.rs                          |                 1/11 |      18/63 |          0 |      6 |
 | src/main.rs                         |                  0/1 |       6/17 |          0 |      1 |
@@ -161,7 +162,7 @@ Code Report
 | src/tty_keys.rs                     |                17/17 |    249/665 |          0 |      1 |
 | src/tty_term_.rs                    |                19/19 |     99/543 |          4 |      0 |
 | src/utempter.rs                     |                  0/0 |        0/0 |          0 |      0 |
-| src/utf8.rs                         |                24/35 |    127/358 |          1 |      1 |
+| src/utf8.rs                         |                24/35 |    127/367 |          1 |      1 |
 | src/utf8_combined.rs                |                  4/4 |       7/17 |          0 |      0 |
 | src/window_.rs                      |                78/82 |    396/891 |          3 |      3 |
 | src/window_buffer.rs                |                17/17 |    124/240 |          0 |      3 |
