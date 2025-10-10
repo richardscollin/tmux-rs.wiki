@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 93861
-- Total unsafe functions: 92.91% (2268 / 2441)
-- Total statements in unsafe blocks: 14058
-- Total static mut items: 192
-- Total unwrap calls: 232
+- Total lines: 93888
+- Total unsafe functions: 92.88% (2269 / 2443)
+- Total statements in unsafe blocks: 14088
+- Total static mut items: 186
+- Total unwrap calls: 242
 
 |                                     |   (unsafe/total) fns | statements | static mut | unwrap |
 | :---------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -27,7 +27,7 @@ Code Report
 | src/cmd_/cmd_display_menu.rs        |                  4/4 |    126/302 |          0 |      1 |
 | src/cmd_/cmd_display_message.rs     |                  2/2 |      26/64 |          0 |      0 |
 | src/cmd_/cmd_display_panes.rs       |                  5/6 |     43/165 |          0 |      3 |
-| src/cmd_/cmd_find.rs                |                31/31 |    196/720 |          3 |      0 |
+| src/cmd_/cmd_find.rs                |                30/31 |    227/679 |          0 |      7 |
 | src/cmd_/cmd_find_window.rs         |                  1/1 |      21/37 |          0 |      0 |
 | src/cmd_/cmd_if_shell.rs            |                  3/4 |      30/76 |          0 |      0 |
 | src/cmd_/cmd_join_pane.rs           |                  1/1 |      46/77 |          0 |      0 |
@@ -44,13 +44,13 @@ Code Report
 | src/cmd_/cmd_load_buffer.rs         |                  2/2 |      20/38 |          0 |      0 |
 | src/cmd_/cmd_lock_server.rs         |                  1/1 |        4/9 |          0 |      0 |
 | src/cmd_/cmd_move_window.rs         |                  1/1 |      21/39 |          0 |      0 |
-| src/cmd_/cmd_new_session.rs         |                  1/1 |     38/212 |          0 |      0 |
+| src/cmd_/cmd_new_session.rs         |                  1/1 |     36/209 |          0 |      1 |
 | src/cmd_/cmd_new_window.rs          |                  1/1 |      38/82 |          0 |      0 |
 | src/cmd_/cmd_paste_buffer.rs        |                  1/1 |      12/44 |          0 |      0 |
 | src/cmd_/cmd_pipe_pane.rs           |                  4/4 |     42/104 |          0 |      0 |
 | src/cmd_/cmd_queue.rs               |                40/41 |    152/418 |          3 |      2 |
 | src/cmd_/cmd_refresh_client.rs      |                  6/6 |     40/197 |          0 |      0 |
-| src/cmd_/cmd_rename_session.rs      |                  1/1 |      15/25 |          0 |      0 |
+| src/cmd_/cmd_rename_session.rs      |                  1/1 |      13/21 |          0 |      0 |
 | src/cmd_/cmd_rename_window.rs       |                  1/1 |       9/11 |          0 |      0 |
 | src/cmd_/cmd_resize_pane.rs         |                  2/2 |     41/116 |          0 |      0 |
 | src/cmd_/cmd_resize_window.rs       |                  1/1 |      20/43 |          0 |      0 |
@@ -126,7 +126,7 @@ Code Report
 | src/layout.rs                       |                33/33 |    194/534 |          0 |      4 |
 | src/layout_custom.rs                |                  8/8 |     37/190 |          0 |      2 |
 | src/layout_set.rs                   |                12/12 |    191/394 |          0 |      0 |
-| src/lib.rs                          |                 9/19 |     22/100 |          0 |      1 |
+| src/lib.rs                          |                10/20 |     24/104 |          0 |      2 |
 | src/libc.rs                         |                40/44 |     53/122 |          0 |      1 |
 | src/log.rs                          |                 1/11 |      18/63 |          0 |      6 |
 | src/main.rs                         |                  0/1 |       6/17 |          0 |      1 |
@@ -150,7 +150,7 @@ Code Report
 | src/server_acl.rs                   |                 9/10 |      26/62 |          1 |      0 |
 | src/server_client.rs                |                56/57 |   435/1385 |          3 |      3 |
 | src/server_fn.rs                    |                26/26 |     74/230 |          0 |      0 |
-| src/session_.rs                     |                36/38 |    179/354 |          2 |      1 |
+| src/session_.rs                     |                36/38 |    176/350 |          2 |      2 |
 | src/spawn.rs                        |                  3/3 |     60/278 |          0 |      1 |
 | src/status.rs                       |                47/49 |   395/1108 |          2 |     15 |
 | src/style_.rs                       |                  7/7 |     47/225 |          2 |      8 |
@@ -162,7 +162,7 @@ Code Report
 | src/tty_keys.rs                     |                17/17 |    249/665 |          0 |      1 |
 | src/tty_term_.rs                    |                19/19 |     99/543 |          4 |      0 |
 | src/utempter.rs                     |                  0/0 |        0/0 |          0 |      0 |
-| src/utf8.rs                         |                24/35 |    127/367 |          1 |      1 |
+| src/utf8.rs                         |                25/36 |    131/372 |          1 |      1 |
 | src/utf8_combined.rs                |                  4/4 |       7/17 |          0 |      0 |
 | src/window_.rs                      |                78/82 |    396/891 |          3 |      3 |
 | src/window_buffer.rs                |                17/17 |    124/240 |          0 |      3 |
