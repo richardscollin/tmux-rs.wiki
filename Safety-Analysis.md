@@ -1,6 +1,6 @@
 Code Report
 ===========
-- Total lines: 93794
+- Total lines: 93801
 - Total unsafe functions: 92.90% (2262 / 2435)
 - Total statements in unsafe blocks: 14062
 - Total static mut items: 186
