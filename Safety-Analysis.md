@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 93788
-- Total unsafe functions: 92.85% (2261 / 2435)
-- Total statements in unsafe blocks: 14057
+- Total lines: 93747
+- Total unsafe functions: 92.77% (2258 / 2434)
+- Total statements in unsafe blocks: 14035
 - Total static mut items: 186
-- Total unwrap calls: 242
+- Total unwrap calls: 243
 
 |                                      |   (unsafe/total) fns | statements | static mut | unwrap |
 | :----------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -153,7 +153,7 @@ Code Report
 | src/server_fn.rs                     |                26/26 |     74/230 |          0 |      0 |
 | src/session_.rs                      |                36/38 |    176/350 |          2 |      2 |
 | src/spawn.rs                         |                  3/3 |     60/278 |          0 |      1 |
-| src/status.rs                        |                47/49 |   395/1108 |          2 |     15 |
+| src/status.rs                        |                44/48 |   373/1074 |          2 |     16 |
 | src/style_.rs                        |                  7/7 |     47/225 |          2 |      8 |
 | src/tmux.rs                          |                11/15 |     77/245 |          8 |     17 |
 | src/tmux_protocol.rs                 |                  0/0 |        0/1 |          0 |      0 |
