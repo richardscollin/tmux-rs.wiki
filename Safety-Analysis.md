@@ -1,8 +1,8 @@
 Code Report
 ===========
-- Total lines: 93801
-- Total unsafe functions: 92.90% (2262 / 2435)
-- Total statements in unsafe blocks: 14062
+- Total lines: 93788
+- Total unsafe functions: 92.85% (2261 / 2435)
+- Total statements in unsafe blocks: 14057
 - Total static mut items: 186
 - Total unwrap calls: 242
 
@@ -49,7 +49,7 @@ Code Report
 | src/cmd_/cmd_new_window.rs           |                  1/1 |      38/82 |          0 |      0 |
 | src/cmd_/cmd_paste_buffer.rs         |                  1/1 |      12/44 |          0 |      0 |
 | src/cmd_/cmd_pipe_pane.rs            |                  4/4 |     42/104 |          0 |      0 |
-| src/cmd_/cmd_queue.rs                |                40/41 |    152/418 |          3 |      2 |
+| src/cmd_/cmd_queue.rs                |                40/41 |    152/417 |          3 |      2 |
 | src/cmd_/cmd_refresh_client.rs       |                  6/6 |     40/197 |          0 |      0 |
 | src/cmd_/cmd_rename_session.rs       |                  1/1 |      13/21 |          0 |      0 |
 | src/cmd_/cmd_rename_window.rs        |                  1/1 |       9/11 |          0 |      0 |
@@ -79,8 +79,8 @@ Code Report
 | src/cmd_/cmd_switch_client.rs        |                  1/1 |      20/66 |          0 |      0 |
 | src/cmd_/cmd_unbind_key.rs           |                  1/1 |      11/40 |          0 |      0 |
 | src/cmd_/cmd_wait_for.rs             |                  8/9 |     45/102 |          1 |      0 |
-| src/cmd_/mod.rs                      |                30/33 |    128/313 |          0 |      1 |
-| src/cmd_parse.rs                     |                27/34 |    173/610 |          0 |     10 |
+| src/cmd_/mod.rs                      |                29/33 |    123/305 |          0 |      1 |
+| src/cmd_parse.rs                     |                27/34 |    173/609 |          0 |     10 |
 | src/colour.rs                        |                 2/18 |     19/156 |          0 |      4 |
 | src/compat/b64.rs                    |                  2/7 |      14/81 |          0 |      0 |
 | src/compat/closefrom.rs              |                  0/1 |        2/4 |          0 |      0 |
