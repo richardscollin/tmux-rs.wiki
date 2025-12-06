@@ -11,7 +11,7 @@ Code Report
 | build.rs                             |                  0/3 |       0/32 |          0 |      2 |
 | fuzz/fuzz_targets/colour_find_rgb.rs |                  0/0 |        0/0 |          0 |      0 |
 | src/alerts.rs                        |                 5/13 |     35/130 |          0 |      0 |
-| src/arguments.rs                     |                40/43 |    180/519 |          0 |      1 |
+| src/arguments.rs                     |                40/43 |    180/518 |          0 |      1 |
 | src/attributes.rs                    |                  0/2 |       0/18 |          0 |      0 |
 | src/bitstr.rs                        |                  5/5 |      11/17 |          0 |      0 |
 | src/cfg_.rs                          |                  5/8 |     61/115 |          2 |      7 |
