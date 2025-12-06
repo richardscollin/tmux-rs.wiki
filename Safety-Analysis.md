@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 93737
+- Total lines: 93730
 - Total unsafe functions: 92.64% (2252 / 2431)
 - Total statements in unsafe blocks: 13933
 - Total static mut items: 184
-- Total unwrap calls: 245
+- Total unwrap calls: 243
 
 |                                      |   (unsafe/total) fns | statements | static mut | unwrap |
 | :----------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -81,7 +81,7 @@ Code Report
 | src/cmd_/cmd_wait_for.rs             |                  8/9 |      44/99 |          1 |      0 |
 | src/cmd_/mod.rs                      |                29/33 |    123/303 |          0 |      1 |
 | src/cmd_parse.rs                     |                25/34 |    160/602 |          0 |     10 |
-| src/colour.rs                        |                 2/18 |     19/156 |          0 |      4 |
+| src/colour.rs                        |                 2/18 |     19/152 |          0 |      2 |
 | src/compat/b64.rs                    |                  2/7 |      14/81 |          0 |      0 |
 | src/compat/closefrom.rs              |                  0/1 |        2/4 |          0 |      0 |
 | src/compat/fdforkpty.rs              |                  1/2 |        1/3 |          0 |      0 |
