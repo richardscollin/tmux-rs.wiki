@@ -1,10 +1,10 @@
 Code Report
 ===========
-- Total lines: 93730
-- Total unsafe functions: 92.64% (2252 / 2431)
-- Total statements in unsafe blocks: 13933
+- Total lines: 93722
+- Total unsafe functions: 92.62% (2247 / 2426)
+- Total statements in unsafe blocks: 13920
 - Total static mut items: 184
-- Total unwrap calls: 243
+- Total unwrap calls: 250
 
 |                                      |   (unsafe/total) fns | statements | static mut | unwrap |
 | :----------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -13,7 +13,7 @@ Code Report
 | src/alerts.rs                        |                 5/13 |     35/130 |          0 |      0 |
 | src/arguments.rs                     |                40/43 |    180/518 |          0 |      1 |
 | src/attributes.rs                    |                  0/2 |       0/18 |          0 |      0 |
-| src/bitstr.rs                        |                  5/5 |      11/17 |          0 |      0 |
+| src/bitstr.rs                        |                  0/0 |       0/12 |          0 |      0 |
 | src/cfg_.rs                          |                  5/8 |     61/115 |          2 |      7 |
 | src/client_.rs                       |                13/13 |    119/389 |         14 |      3 |
 | src/cmd_/cmd_attach_session.rs       |                  2/2 |      23/80 |          0 |      0 |
@@ -110,7 +110,7 @@ Code Report
 | src/environ_.rs                      |                13/15 |     47/108 |          0 |      2 |
 | src/event_.rs                        |                12/12 |      14/34 |          0 |      0 |
 | src/file.rs                          |                29/30 |    187/486 |          0 |      1 |
-| src/format.rs                        |              233/240 |   882/2393 |          1 |      9 |
+| src/format.rs                        |              233/240 |   882/2393 |          1 |     10 |
 | src/format_draw_.rs                  |                15/16 |    168/543 |          0 |      0 |
 | src/grid_.rs                         |                50/51 |    313/788 |          1 |      2 |
 | src/grid_reader_.rs                  |                17/17 |     67/219 |          0 |      0 |
@@ -118,7 +118,7 @@ Code Report
 | src/hyperlinks_.rs                   |                  7/9 |      50/82 |          1 |      0 |
 | src/image_.rs                        |                  6/7 |      28/81 |          2 |      3 |
 | src/image_sixel.rs                   |                16/17 |    146/338 |          0 |      4 |
-| src/input.rs                         |                65/66 |   384/1013 |          0 |     10 |
+| src/input.rs                         |                65/66 |   384/1013 |          0 |     15 |
 | src/input_keys.rs                    |                11/12 |     76/209 |          3 |      3 |
 | src/job_.rs                          |                14/14 |     63/201 |          1 |      1 |
 | src/key_bindings_.rs                 |                18/20 |     78/159 |          1 |      1 |
@@ -144,7 +144,7 @@ Code Report
 | src/proc.rs                          |                16/17 |    110/190 |          0 |      6 |
 | src/regsub.rs                        |                  3/3 |      19/51 |          0 |      0 |
 | src/resize.rs                        |                10/10 |     55/212 |          0 |      2 |
-| src/screen_.rs                       |                24/24 |    162/366 |          1 |      0 |
+| src/screen_.rs                       |                24/24 |    160/363 |          1 |      1 |
 | src/screen_redraw.rs                 |                19/19 |    194/439 |          0 |      2 |
 | src/screen_write.rs                  |                68/68 |   600/1240 |          1 |      1 |
 | src/server.rs                        |                17/17 |    112/277 |         12 |      0 |
