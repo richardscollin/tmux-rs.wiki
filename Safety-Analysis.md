@@ -1,8 +1,8 @@
 Code Report
 ===========
-- Total lines: 93722
+- Total lines: 93715
 - Total unsafe functions: 92.62% (2247 / 2426)
-- Total statements in unsafe blocks: 13920
+- Total statements in unsafe blocks: 13922
 - Total static mut items: 184
 - Total unwrap calls: 250
 
@@ -31,7 +31,7 @@ Code Report
 | src/cmd_/cmd_find.rs                 |                30/31 |    227/679 |          0 |      7 |
 | src/cmd_/cmd_find_window.rs          |                  1/1 |      21/37 |          0 |      0 |
 | src/cmd_/cmd_if_shell.rs             |                  3/4 |      30/76 |          0 |      0 |
-| src/cmd_/cmd_join_pane.rs            |                  1/1 |      46/77 |          0 |      0 |
+| src/cmd_/cmd_join_pane.rs            |                  1/1 |      46/73 |          0 |      0 |
 | src/cmd_/cmd_kill_pane.rs            |                  1/1 |       7/17 |          0 |      0 |
 | src/cmd_/cmd_kill_server.rs          |                  1/1 |        1/4 |          0 |      0 |
 | src/cmd_/cmd_kill_session.rs         |                  1/1 |       5/16 |          0 |      0 |
@@ -73,13 +73,13 @@ Code Report
 | src/cmd_/cmd_show_options.rs         |                  3/3 |     31/129 |          0 |      0 |
 | src/cmd_/cmd_show_prompt_history.rs  |                  1/1 |       6/33 |          0 |      0 |
 | src/cmd_/cmd_source_file.rs          |                  6/6 |     48/110 |          0 |      0 |
-| src/cmd_/cmd_split_window.rs         |                  1/1 |     55/106 |          0 |      0 |
+| src/cmd_/cmd_split_window.rs         |                  1/1 |     55/102 |          0 |      0 |
 | src/cmd_/cmd_swap_pane.rs            |                  1/1 |      12/81 |          0 |      0 |
 | src/cmd_/cmd_swap_window.rs          |                  1/1 |      25/34 |          0 |      0 |
 | src/cmd_/cmd_switch_client.rs        |                  1/1 |      20/66 |          0 |      0 |
 | src/cmd_/cmd_unbind_key.rs           |                  1/1 |      11/40 |          0 |      0 |
 | src/cmd_/cmd_wait_for.rs             |                  8/9 |      44/99 |          1 |      0 |
-| src/cmd_/mod.rs                      |                29/33 |    123/303 |          0 |      1 |
+| src/cmd_/mod.rs                      |                29/33 |    125/306 |          0 |      1 |
 | src/cmd_parse.rs                     |                25/34 |    160/602 |          0 |     10 |
 | src/colour.rs                        |                 2/18 |     19/152 |          0 |      2 |
 | src/compat/b64.rs                    |                  2/7 |      14/81 |          0 |      0 |
