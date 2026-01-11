@@ -1,10 +1,10 @@
 Code Report
 ===========
 - Total lines: 93681
-- Total unsafe functions: 92.41% (2241 / 2425)
-- Total statements in unsafe blocks: 13882
+- Total unsafe functions: 92.37% (2240 / 2425)
+- Total statements in unsafe blocks: 13874
 - Total static mut items: 180
-- Total unwrap calls: 249
+- Total unwrap calls: 259
 
 |                                      |   (unsafe/total) fns | statements | static mut | unwrap |
 | :----------------------------------- |  ------------------: | ---------: | ---------: | -----: |
@@ -25,7 +25,7 @@ Code Report
 | src/cmd_/cmd_confirm_before.rs       |                  4/4 |      24/55 |          0 |      0 |
 | src/cmd_/cmd_copy_mode.rs            |                  1/1 |      15/30 |          0 |      0 |
 | src/cmd_/cmd_detach_client.rs        |                  1/1 |      10/32 |          0 |      0 |
-| src/cmd_/cmd_display_menu.rs         |                  4/4 |    126/302 |          0 |      1 |
+| src/cmd_/cmd_display_menu.rs         |                  4/4 |    124/296 |          0 |      1 |
 | src/cmd_/cmd_display_message.rs      |                  2/2 |      26/64 |          0 |      0 |
 | src/cmd_/cmd_display_panes.rs        |                  5/6 |     43/165 |          0 |      3 |
 | src/cmd_/cmd_find.rs                 |                30/31 |    227/679 |          0 |      7 |
@@ -110,8 +110,8 @@ Code Report
 | src/environ_.rs                      |                13/15 |     47/108 |          0 |      2 |
 | src/event_.rs                        |                12/12 |      14/34 |          0 |      0 |
 | src/file.rs                          |                29/30 |    187/484 |          0 |      1 |
-| src/format.rs                        |              232/240 |   881/2392 |          1 |     10 |
-| src/format_draw_.rs                  |                15/16 |    168/543 |          0 |      0 |
+| src/format.rs                        |              232/240 |   882/2393 |          1 |     11 |
+| src/format_draw_.rs                  |                15/16 |    168/545 |          0 |      2 |
 | src/grid_.rs                         |                50/51 |    313/786 |          1 |      2 |
 | src/grid_reader_.rs                  |                17/17 |     67/219 |          0 |      0 |
 | src/grid_view.rs                     |                16/17 |      47/83 |          0 |      0 |
@@ -131,8 +131,8 @@ Code Report
 | src/libc.rs                          |                40/44 |     53/122 |          0 |      1 |
 | src/log.rs                           |                 1/11 |      18/63 |          0 |      6 |
 | src/main.rs                          |                  0/1 |       6/17 |          0 |      1 |
-| src/menu_.rs                         |                12/12 |    113/328 |          0 |      4 |
-| src/mode_tree.rs                     |                41/41 |    169/576 |          0 |     18 |
+| src/menu_.rs                         |                11/12 |    109/323 |          0 |     11 |
+| src/mode_tree.rs                     |                41/41 |    168/575 |          0 |     18 |
 | src/names.rs                         |                  6/6 |      43/82 |          0 |      1 |
 | src/ncurses_.rs                      |                  0/0 |        0/0 |          0 |      0 |
 | src/notify.rs                        |                12/12 |     98/178 |          0 |      0 |
@@ -153,7 +153,7 @@ Code Report
 | src/server_fn.rs                     |                26/26 |     74/230 |          0 |      0 |
 | src/session_.rs                      |                36/38 |    176/349 |          2 |      2 |
 | src/spawn.rs                         |                  3/3 |     60/278 |          0 |      1 |
-| src/status.rs                        |                44/48 |   369/1069 |          2 |     16 |
+| src/status.rs                        |                44/48 |   367/1065 |          2 |     16 |
 | src/style_.rs                        |                  7/7 |     47/225 |          2 |      8 |
 | src/tmux.rs                          |                11/15 |     76/243 |          8 |     16 |
 | src/tmux_protocol.rs                 |                  0/0 |        0/1 |          0 |      0 |
