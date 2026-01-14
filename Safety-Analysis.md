@@ -1,8 +1,8 @@
 Code Report
 ===========
-- Total lines: 93681
+- Total lines: 93676
 - Total unsafe functions: 92.37% (2240 / 2425)
-- Total statements in unsafe blocks: 13874
+- Total statements in unsafe blocks: 13872
 - Total static mut items: 180
 - Total unwrap calls: 259
 
@@ -169,7 +169,7 @@ Code Report
 | src/window_buffer.rs                 |                17/17 |    122/238 |          0 |      3 |
 | src/window_client.rs                 |                12/12 |     76/150 |          0 |      3 |
 | src/window_clock.rs                  |                  6/6 |     63/102 |          0 |      0 |
-| src/window_copy.rs                   |              193/193 |  1525/2976 |          0 |      6 |
+| src/window_copy.rs                   |              193/193 |  1523/2976 |          0 |      6 |
 | src/window_customize.rs              |                37/37 |    284/751 |          0 |      4 |
 | src/window_tree.rs                   |                30/30 |    299/685 |          0 |      7 |
 | src/xmalloc.rs                       |                12/19 |      16/69 |          0 |      2 |
