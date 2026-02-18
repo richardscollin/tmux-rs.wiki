@@ -2,7 +2,7 @@ Code Report
 ===========
 - Total lines: 93676
 - Total unsafe functions: 92.37% (2240 / 2425)
-- Total statements in unsafe blocks: 13872
+- Total statements in unsafe blocks: 13874
 - Total static mut items: 180
 - Total unwrap calls: 259
 
@@ -112,7 +112,7 @@ Code Report
 | src/file.rs                          |                29/30 |    187/484 |          0 |      1 |
 | src/format.rs                        |              232/240 |   882/2393 |          1 |     11 |
 | src/format_draw_.rs                  |                15/16 |    168/545 |          0 |      2 |
-| src/grid_.rs                         |                50/51 |    313/786 |          1 |      2 |
+| src/grid_.rs                         |                50/51 |    315/788 |          1 |      2 |
 | src/grid_reader_.rs                  |                17/17 |     67/219 |          0 |      0 |
 | src/grid_view.rs                     |                16/17 |      47/83 |          0 |      0 |
 | src/hyperlinks_.rs                   |                  7/9 |      50/82 |          1 |      0 |
