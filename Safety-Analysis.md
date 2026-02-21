@@ -1,14 +1,14 @@
 Code Report
 ===========
-- Total lines: 93676
-- Total unsafe functions: 92.37% (2240 / 2425)
-- Total statements in unsafe blocks: 13874
+- Total lines: 93620
+- Total unsafe functions: 92.38% (2242 / 2427)
+- Total statements in unsafe blocks: 13870
 - Total static mut items: 180
 - Total unwrap calls: 259
 
 |                                      |   (unsafe/total) fns | statements | static mut | unwrap |
 | :----------------------------------- |  ------------------: | ---------: | ---------: | -----: |
-| build.rs                             |                  0/3 |       0/32 |          0 |      2 |
+| build.rs                             |                  0/3 |       0/29 |          0 |      2 |
 | fuzz/fuzz_targets/colour_find_rgb.rs |                  0/0 |        0/0 |          0 |      0 |
 | src/alerts.rs                        |                 5/13 |     35/130 |          0 |      0 |
 | src/arguments.rs                     |                40/43 |    180/518 |          0 |      1 |
@@ -134,14 +134,13 @@ Code Report
 | src/menu_.rs                         |                11/12 |    109/323 |          0 |     11 |
 | src/mode_tree.rs                     |                41/41 |    168/575 |          0 |     18 |
 | src/names.rs                         |                  6/6 |      43/82 |          0 |      1 |
-| src/ncurses_.rs                      |                  0/0 |        0/0 |          0 |      0 |
 | src/notify.rs                        |                12/12 |     98/178 |          0 |      0 |
 | src/options_.rs                      |                56/65 |    216/634 |          0 |     20 |
 | src/options_table.rs                 |                  0/0 |        0/0 |          1 |      0 |
 | src/osdep.rs                         |                  6/6 |      47/79 |          2 |      0 |
 | src/paste.rs                         |                15/17 |     77/139 |          5 |      4 |
 | src/popup.rs                         |                14/20 |    193/438 |          0 |      2 |
-| src/proc.rs                          |                16/17 |    110/190 |          0 |      6 |
+| src/proc.rs                          |                16/17 |    109/188 |          0 |      6 |
 | src/regsub.rs                        |                  3/3 |      19/51 |          0 |      0 |
 | src/resize.rs                        |                10/10 |     55/212 |          0 |      2 |
 | src/screen_.rs                       |                24/24 |    160/363 |          1 |      1 |
@@ -157,11 +156,11 @@ Code Report
 | src/style_.rs                        |                  7/7 |     47/225 |          2 |      8 |
 | src/tmux.rs                          |                11/15 |     76/243 |          8 |     16 |
 | src/tmux_protocol.rs                 |                  0/0 |        0/1 |          0 |      0 |
-| src/tty_.rs                          |              117/117 |   691/1570 |          3 |      3 |
+| src/tty_.rs                          |              118/118 |   691/1571 |          3 |      3 |
 | src/tty_acs.rs                       |                  4/8 |      11/32 |          0 |      0 |
 | src/tty_features.rs                  |                  4/4 |      16/55 |          1 |      0 |
-| src/tty_keys.rs                      |                17/17 |    249/659 |          0 |      1 |
-| src/tty_term_.rs                     |                19/19 |     99/543 |          4 |      0 |
+| src/tty_keys.rs                      |                18/18 |    251/662 |          0 |      1 |
+| src/tty_term_.rs                     |                19/19 |     94/539 |          4 |      0 |
 | src/utempter.rs                      |                  0/0 |        0/0 |          0 |      0 |
 | src/utf8.rs                          |                25/36 |    131/372 |          1 |      1 |
 | src/utf8_combined.rs                 |                  4/4 |       7/17 |          0 |      0 |
